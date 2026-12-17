@@ -1,9 +1,7 @@
 name: Build release APK
 
-# Run this from the "Actions" tab (or push a tag) on a normal machine or
-# GitHub's runner. The Windows PC used for day-to-day development blocks
-# Flutter's gen_snapshot/impellerc engine binaries, so release builds
-# cannot run there, but they work fine on GitHub's clean Linux runners.
+# Run this from the "Actions" tab or push a version tag (v*) to build a
+# release APK and attach it to the GitHub Release.
 
 on:
   workflow_dispatch:

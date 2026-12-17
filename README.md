@@ -174,18 +174,6 @@ flutter build apk --release
 
 The APK is written to `build/app/outputs/flutter-apk/app-release.apk`.
 
-### Build on a restricted Windows PC
-
-If Windows Application Control blocks Flutter's engine binaries
-(`gen_snapshot.exe`, `impellerc.exe`), release and profile builds cannot run on
-that PC. In that case either:
-
-- run `powershell -ExecutionPolicy Bypass -File tool/build_apk_debug.ps1`
-  to produce an installable debug APK, or
-- push a tag like `v1.0.0` and let the **Build release APK** GitHub Actions
-  workflow (`.github/workflows/build-release-apk.yml`) build the release APK
-  and attach it to the GitHub Release.
-
 ### Releases
 
 Pushing a version tag (`v*`) runs the workflow, builds a release APK and uploads
@@ -236,8 +224,6 @@ docs/
 android/ ios/ web/               platform projects
 .github/workflows/
   build-release-apk.yml          CI release APK builder
-tool/
-  build_apk_debug.ps1            debug-build workaround for restricted Windows
 ```
 
 ---
